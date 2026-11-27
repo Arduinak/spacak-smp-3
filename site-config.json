@@ -108,8 +108,8 @@
     ]
   },
   "modpack": {
-    "version": "1.0.0",
-    "url": "https://drive.google.com/drive/u/1/folders/1KLi2RM3La7mIQYf5UXhUV_3EXyedpA82",
+    "version": "ESOHMSMp/McV1.21.1/NeoF.V21.1.250/MpV1.1/Stock",
+    "url": "https://drive.google.com/drive/folders/1RU0DR0SbLfpQOhDLA18aOajwIGCaZvkN?hl=en",
     "locked": false,
     "file": "",
     "mods": [
@@ -132,7 +132,8 @@
       "Steam 'n' Rails",
       "FTB Quests",
       "Artifacts",
-      "Relics"
+      "Relics",
+      "TACZ"
     ]
   },
   "events": [
